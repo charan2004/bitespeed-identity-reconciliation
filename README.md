@@ -2,6 +2,10 @@
 
 A production-ready REST API that consolidates customer identities across multiple purchases using a linked-contact graph stored in PostgreSQL.
 
+## Live Endpoint
+
+POST https://bitespeed-identity-reconciliation-17m8.onrender.com/identify 
+
 This implementation includes:
 
 - Transaction-safe primary merging
@@ -244,5 +248,4 @@ A mapping layer isolates the database representation from the API contract.
 
 # 👨‍💻 Author
 
-**Charan**  
-B.Tech Cyber Security
+**Charan K**  
